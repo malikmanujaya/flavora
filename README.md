@@ -5,8 +5,13 @@ A portfolio piece by **CodeMithuru**. The restaurant, menu, prices and people ar
 ```bash
 npm install
 npm run dev     # http://localhost:3000
-npm run build
+npm run build   # static site in /out
+npm run deploy  # build + upload to Cloudflare Pages
 ```
+
+## Hosting
+
+The site is a static export (`output: "export"`), hosted free on Cloudflare Pages at `flavora.pages.dev`. Run `npx wrangler@4 login` once to connect your Cloudflare account, then `npm run deploy` publishes whatever is in the folder.
 
 ## Stack
 

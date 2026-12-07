@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "deploy": "next build && npx wrangler@4 pages deploy out --project-name flavora --branch main --commit-dirty=true"
   },
   "dependencies": {
     "next": "^16.4.6",

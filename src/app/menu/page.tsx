@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { Suspense } from "react";
 import { menu, price, restaurant } from "@/data/site";
+import TableNumber from "./TableNumber";
 
 export const metadata: Metadata = {
   title: "Menu — Flavora",
@@ -11,14 +13,7 @@ export const metadata: Metadata = {
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
 /** The page a table QR code opens: a phone-first menu, nothing else. */
-export default async function PhoneMenu({
-  searchParams,
-}: {
-  searchParams: Promise<{ table?: string }>;
-}) {
-  const { table } = await searchParams;
-  const tableNo = table && /^\d{1,3}$/.test(table) ? table : null;
-
+export default function PhoneMenu() {
   return (
     <div className="mx-auto min-h-svh max-w-xl">
       <header className="px-5 pb-6 pt-8">
@@ -26,7 +21,9 @@ export default async function PhoneMenu({
           <Link href="/" className="font-display text-3xl">
             Flavora
           </Link>
-          {tableNo && <span className="label">Table {tableNo}</span>}
+          <Suspense fallback={null}>
+            <TableNumber />
+          </Suspense>
         </div>
         <p className="mt-3 text-[0.9375rem] text-muted">
           Prices in rupees, service not included. (v) vegetarian. Order with your server whenever
