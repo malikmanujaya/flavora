@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "deploy": "next build && npx wrangler@4 pages deploy out --project-name flavora --branch main --commit-dirty=true"
+    "deploy": "next build && wrangler deploy"
   },
   "dependencies": {
     "next": "^16.4.6",
@@ -24,6 +24,7 @@
     "eslint": "^9.39.0",
     "eslint-config-next": "^16.4.6",
     "tailwindcss": "^4.3.5",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "wrangler": "^4.171.0"
   }
 }
