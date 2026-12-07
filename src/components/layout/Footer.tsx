@@ -45,19 +45,22 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="wrap overflow-hidden">
+      {/* Wordmark sized to the container width, so it lines up with the columns above at any screen size. */}
+      <div className="wrap @container pb-6">
         <p
           aria-hidden
-          className="translate-y-[18%] select-none font-display text-[clamp(5rem,22vw,20rem)] leading-[0.8] text-paper/[0.07]"
+          className="select-none whitespace-nowrap font-display text-[25.8cqw] leading-[0.85] text-paper/[0.07]"
         >
           Flavora
         </p>
       </div>
 
       <div className="border-t border-paper/15">
-        <div className="wrap flex flex-col gap-2 py-5 text-[0.8125rem] text-paper/50 sm:flex-row sm:justify-between">
+        <div className="wrap flex items-center justify-between gap-4 py-5 text-[0.8125rem] text-paper/50">
           <p>&copy; {new Date().getFullYear()} Flavora. All rights reserved.</p>
-          <p>{restaurant.phone}</p>
+          <a href="#top" className="transition-colors hover:text-paper">
+            Back to top &uarr;
+          </a>
         </div>
       </div>
     </footer>
