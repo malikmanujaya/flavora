@@ -159,8 +159,9 @@ export const restaurant = {
 
 export const codeMithuru = {
   whatsapp:
-    "https://wa.me/94719735645?text=Hi%20CodeMithuru%2C%20I%27d%20like%20a%20website%20like%20Flavora.",
-  phone: "+94 71 973 5645",
+    "https://wa.me/94769028006?text=Hi%20CodeMithuru%2C%20I%27d%20like%20a%20website%20like%20Flavora.",
+  phone: "+94 76 902 8006",
+  email: "codemithuru.info@gmail.com",
 };
 
 export function price(value: number) {

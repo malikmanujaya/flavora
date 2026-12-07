@@ -30,7 +30,18 @@ export default function Footer() {
             </a>
             .
           </p>
-          <p className="mt-1 text-paper/60">WhatsApp {codeMithuru.phone}</p>
+          <ul className="mt-2 space-y-1 text-paper/60">
+            <li>
+              <a href={codeMithuru.whatsapp} target="_blank" rel="noreferrer" className="hover:text-paper">
+                WhatsApp {codeMithuru.phone}
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${codeMithuru.email}`} className="hover:text-paper">
+                {codeMithuru.email}
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
 
